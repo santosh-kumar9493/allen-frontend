@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Java Backend Mastery",
+    "description": "Spring Boot, JPA, Hibernate, REST APIs",
+    "price": 4999
+  },
+  {
+    "id": 2,
+    "title": "DSA for Interviews",
+    "description": "450 problems, patterns, and mock interviews",
+    "price": 2999
+  },
+  {
+    "id": 3,
+    "title": "System Design Basics",
+    "description": "LLD, HLD, scalability, and trade-offs",
+    "price": 3999
+  }
+]
