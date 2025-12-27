@@ -3,6 +3,8 @@ import About from './components/About.jsx';
 import Course from './components/Course.jsx';
 import Header from './components/Header.jsx';
 import {useEffect, useState} from "react";
+import {RecoilRoot} from "recoil";
+import CounterGame from "./components/CounterGame.jsx";
 
 function App(){
 
@@ -17,14 +19,17 @@ function App(){
   },[]);
 
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element  = {<Layout />} >
-          <Route path='/about' element={<About title = { "Hellow rold"}/>} />
-          <Route path='/courses' element={<Course courses = {courses} /> }/>
-        </Route>
-      </Routes>
-    </BrowserRouter>
+    <RecoilRoot>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element  = {<Layout />} >
+            <Route path='/about' element={<About title = { "Hellow rold"}/>} />
+            <Route path='/courses' element={<Course courses = {courses} /> }/>
+            <Route path='/counterGame' element={<CounterGame/> }/>
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </RecoilRoot>
   )
 }
 
