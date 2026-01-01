@@ -16,5 +16,11 @@
     "title": "System Design Basics",
     "description": "LLD, HLD, scalability, and trade-offs",
     "price": 3999
+  },
+    {
+    "id": 4,
+    "title": "System Design Basics",
+    "description": "LLD, HLD, scalability, and trade-offs",
+    "price": 3999
   }
 ]
